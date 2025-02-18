@@ -1,0 +1,1 @@
+* [Watch R1 "think" with animated chains of thought](https://news.ycombinator.com/item?id=43080531)
